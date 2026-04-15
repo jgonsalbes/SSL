@@ -1,0 +1,1 @@
+El compilador es el gcc 15.2.0 y el lenguaje es el C17.
